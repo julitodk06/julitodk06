@@ -12,28 +12,28 @@ Based in **Yerba Buena, Tucumán, Argentina**. Open to remote and international 
 
 - **AI products and automation:** LLM integrations, AI agents, workflow orchestration, human-in-the-loop approvals and API-driven operations.
 - **Product and transformation:** roadmaps, requirements, delivery milestones, QA, security controls, risk registers and stakeholder alignment.
-- **Enterprise platforms:** CRM architecture, React and Node.js systems, SQL data layers, Docker, Azure, Redis and CI/CD.
+- **Enterprise platforms:** CRM architecture, React and Node.js systems, SQL data layers, Docker, Azure, Redis and CI/CD concepts.
 - **Web3 infrastructure:** RWA tokenization models, smart contracts, compliance-oriented workflows and digital-asset architecture.
 
 ## Selected systems
 
 | System | Scope | Architecture signals |
 | --- | --- | --- |
-| **[LexiaCode OS](https://github.com/julitodk06/lexiacode-os-case-study)** | Private AI-enabled CRM and commercial operations platform with 15+ operational modules | React, Node.js, Express, Prisma, SQLite, role-based controls, human-in-the-loop workflows |
+| **[LexiaCode OS](https://github.com/julitodk06/lexiacode-os-case-study)** | Private AI-enabled CRM and commercial operations platform with modular workflows | React, Node.js, Express, Prisma, SQLite, role-based controls, human-in-the-loop workflows |
 | **[RWA Tokenization Architecture](https://github.com/julitodk06/rwa-tokenization-architecture)** | Public case study documenting the private platform's Phase 1 institutional B2B foundation | NestJS, Next.js, PostgreSQL, Redis, multi-tenancy, RLS, least privilege, append-only audit trail |
 | **Institutional AI Modernization** | Low-risk AI adoption and automation blueprints for organizations | LLM workflows, human review, reporting controls, structured approvals |
 
-## Selected delivery impact
+## Selected delivery scope
 
-- Directed **25+ staged product, QA and security milestones** across LexiaCode OS.
-- Delivered **15+ operational modules** within an AI-enabled commercial platform.
-- Designed automation and CRM workflows associated with a reported **40% reduction in operational cycle times**.
-- Designed **10+ digital-transformation and AI-adoption programs** for institutions and regional productive sectors.
-- Structured RWA and technology engagements representing **USD 2.5M+ in aggregate potential project value**; this figure is not recognized revenue.
+- Directed staged product, QA and security delivery for LexiaCode OS.
+- Coordinated delivery of modular CRM and commercial workflows with role-based and human-in-the-loop controls.
+- Designed AI-assisted automation, content and reporting workflows for operational execution.
+- Developed tourism, innovation and regional-development proposals through Fundación Fundatur.
+- Structured preliminary RWA/tokenization concepts and technology roadmaps, with due diligence and clear execution boundaries.
 
 ## Core stack
 
-`Python` · `TypeScript` · `React` · `Next.js` · `Node.js` · `Express` · `NestJS` · `Prisma` · `TypeORM` · `PostgreSQL` · `SQLite` · `Redis` · `Docker` · `Azure` · `Linux` · `Nginx` · `GitHub Actions`
+`Python` · `React` · `Node.js` · `Express` · `Prisma` · `SQL` · `PostgreSQL` · `SQLite` · `REST APIs` · `Azure` · `Docker` · `Git/GitHub` · `Linux` · `Nginx` · `Redis` · `Vite` · `CI/CD Concepts`
 
 ## Current focus
 
