@@ -1,6 +1,6 @@
 # Julio Antonio Villalobo
 
-### AI Transformation & Product Leader | GenAI | Enterprise Automation | RWA Architecture
+### RWA Protocol & Full-Stack Architect | Solidity, Foundry, ERC-3643 | Enterprise AI & Automation
 
 I design, architect, and lead production-grade AI-enabled systems, enterprise operations platforms, and digital asset infrastructure. My work connects business strategy, software architecture, security gates, and deterministic production delivery.
 
@@ -10,7 +10,7 @@ Based in **Yerba Buena, Tucumán, Argentina** · Open to remote roles, internati
 
 ---
 
-## Featured Production & Case Studies
+## Featured Systems & Reference Architectures
 
 | System | Role & Scope | Architecture & Delivery Signals |
 | :--- | :--- | :--- |
