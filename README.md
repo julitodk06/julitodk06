@@ -31,7 +31,7 @@ Based in **Yerba Buena, Tucumán, Argentina** · Open to remote roles, internati
 
 ## Tech Stack
 
-`TypeScript` · `Next.js` · `React 19` · `Node.js` · `Python` · `PostgreSQL` · `Prisma` · `Docker` · `Tailwind CSS` · `Vitest` · `GitHub Actions` · `REST APIs` · `Redis`
+`Solidity` · `Foundry` · `ERC-3643` · `Aiken` · `TypeScript` · `Next.js` · `React 19` · `Node.js` · `Python` · `PostgreSQL` · `Prisma` · `Docker` · `Tailwind CSS` · `Vitest` · `GitHub Actions` · `REST APIs` · `Redis`
 
 ---
 
