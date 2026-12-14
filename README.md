@@ -14,9 +14,12 @@ Based in **Yerba Buena, Tucumán, Argentina** · Open to remote roles, internati
 
 | System | Role & Scope | Architecture & Delivery Signals |
 | :--- | :--- | :--- |
+| **[RWA Tokenization Platform (EVM)](https://github.com/julitodk06/rwa-tokenization-evm)** | Institutional ERC-3643-inspired RWA security token protocol (reference architecture) | Solidity 0.8.28, OpenZeppelin v5.7.0, Foundry, `IdentityRegistry`, `RWASecurityToken`, `RWATokenFactory`, `YieldDistributor`, fuzz & invariant tests, Slither CI |
+| **[RWA Indexer & Compliance API](https://github.com/julitodk06/rwa-indexer-compliance-api)** | Off-chain EVM indexer, cap-table reconciliation & compliance API (reference architecture) | TypeScript, Fastify 5, `viem`, PostgreSQL 16, OpenAPI 3.1, reorg-safe idempotent log ingestion, live Anvil integration tests |
+| **[Cardano RWA Milestone Vault](https://github.com/julitodk06/cardano-rwa-vault)** | Programmable milestone escrow & fractionalized RWA tokenization on Cardano | Aiken (Plutus V3 / eUTxO), TypeScript off-chain SDK, Next.js solvency audit UI, Yaci DevKit integration tests |
+| **[RWA Tokenization Architecture](https://github.com/julitodk06/rwa-tokenization-architecture)** | Multi-tenant institutional asset tokenization blueprint (off-chain & compliance) | NestJS, Next.js, PostgreSQL RLS, Redis, least-privilege access, append-only audit trail |
 | **[LexiaCode Official Website](https://github.com/julitodk06/lexiacode-website)** | **Live in Production:** [lexiacode.com](https://lexiacode.com)<br>Commercial & technology showcase for Web3/AI services | Next.js 16.3.3 (App Router), TypeScript 5.7, Tailwind 4, 100% pure static export (28 endpoints), zero-backend deterministic chatbot, reproducible CI/CD pipeline |
 | **[LexiaCode OS (Case Study)](https://github.com/julitodk06/lexiacode-os-case-study)** | Architecture & delivery of an AI-assisted CRM & commercial operations platform | React, Node.js, Express, Prisma, SQLite, role-based access control (RBAC), human-in-the-loop verification |
-| **[RWA Tokenization Architecture](https://github.com/julitodk06/rwa-tokenization-architecture)** | Multi-tenant institutional asset tokenization blueprint (Phase 1) | NestJS, Next.js, PostgreSQL RLS, Redis, least privilege access, append-only audit trail |
 
 ---
 
